@@ -1,0 +1,6 @@
+{
+  "Vip": false,
+  "Moderator": false,
+  "Admin": false,
+  "Tag": "<font=\"NotoSansJP-Regular SDF\"><color=#FFFFFF>⚠<color=#DFE6F6>I<color=#BFCDED>s<color=#9FB4E4>r<color=#7F9BDB>a<color=#5F82D2>e<color=#3F69C9>l <color=#1F50C0>S<color=#0038B8>o<color=#1F50C0>l<color=#3F69C9>d<color=#5F82D2>i<color=#7F9BDB>e<color=#9FB4E4>r<color=#BFCDED>⚠ <color=#DFE6F6>|<color=#FFFFFF>| </color><color=#FFFFFF>"
+}
