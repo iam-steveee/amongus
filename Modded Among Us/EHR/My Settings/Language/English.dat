@@ -1,4 +1,4 @@
-HostText:<font="NotoSansJP-Regular SDF"><color=#6B0B3B>G<color=#901353>o<color=#BC2B77>o<color=#E5509B>d <color=#FF86BE>B<color=#FFD6E8>oy  ♥
+HostText:<font="NotoSansJP-Regular SDF"><color=#6B0B3B>I<color=#811047> <color=#97165C>W<color=#AD1C72>a<color=#C32388>n<color=#D92A9E>n<color=#E83BAE>a <color=#F04DBB>B<color=#F565C9>e<color=#F77DD3> <color=#F991DD>Y<color=#FBA9E7>o<color=#FDBFEF>u<color=#FFD6E8>r<color=#FFE5F1>s <color=#FFF0F7>♥
 HostColor:#F5D0FE
 HostIconInMeeting:HOST: {0}
 Icon: 
@@ -9,8 +9,8 @@ ThankYouForUsingEHR:Thank you for using EHR!
 GLHF:Good Luck & Have Fun!
 GameOver:Game Over
 Win: Wins!
-DefaultSystemMessageTitle:<color=#6B0B3B>STE<color=#901353>VE'<color=#BC2B77>S S<color=#E5509B>YST<color=#FF86BE>EM M<color=#FFD6E8>SG ツ</color></color></color></color></color></color>
-MessageFromTheHost:▶ [ Important ♡ STEVE ♡ Said - ] ◀
+DefaultSystemMessageTitle:<font="NotoSansJP-Regular SDF"><color=#6B0B3B>S<color=#791047>e<color=#871453>n<color=#95175F>p<color=#A31B6A>a<color=#B11E76>i<color=#BF2281>, <color=#CD268D>U<color=#DB2998>w<color=#E92DA4>U<color=#F13EAF>.<color=#F550BA> <color=#F762C5>L<color=#F974D0>o<color=#FB86DB>o<color=#FD98E6>k <color=#FFA9EC>a<color=#FFB9F0>t <color=#FFC9F4>m<color=#FFD9F7>e <color=#FFE5FA>C<color=#FAD9F0>u<color=#F5CDE6>t<color=#F0C1DC>i<color=#EBB5D2>e<color=#E6A9C8>, <color=#E19DBE>I<color=#DB91B4>L<color=#D585AA>Y <color=#CF79A0>♥</color></font>
+MessageFromTheHost:★ [ Fuck Off, Read My Message ] ★
 MessageFromDev:★[ Developer ]★
 MessageFromGurge44:★[ Gurge44 ]★
 MessageFromKPD:★[ KARPED1EM ]★
@@ -22,7 +22,9 @@ announcementChangelog:<size=3f>ChangeLogs v{0}</size>\n{1}
 Server:<#00ffa5>Server:</color> 
 VersionMismatch:{0} has a different version of the mod installed
 ModMismatch:{0} has a different mod installed that isn't compatible with EHR <#ffff00>⚠</color>
-PrivacyPolicy:<size=200%>Have you read and agree to the Privacy Policy and Code Of Conduct available on the mod's official GitHub repository?</size>\nYou must accept them to continue.
+EHRConsentPopUp:<size=2.0>Welcome to Endless Host Roles!</size>\n\n<size=1.3>By playing online with this mod, you acknowledge that certain technical and gameplay data may be processed in connection with mod services and platform interactions.\n\n> <link="https://github.com/Gurge44/EndlessHostRoles#privacy-policy">Privacy Policy</link> - Covers what information is collected, how it is used, and under what circumstances it may be retained or acted upon.\n\n> <link="https://github.com/Gurge44/EndlessHostRoles/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</link> - Outlines the standards of behaviour expected of all players and the consequences of violations.\n\nPress Accept to confirm you have read and agree to both.</size>
+Reject:Reject
+Accept:Accept
 Yes:Yes
 No:No
 None:None
@@ -119,6 +121,7 @@ Prefix.Blind:Blind
 Prefix.Blocked:Blocked
 Prefix.Bloodlust:Bloodlust
 Prefix.Bloodmoon:Bloodmoon
+Prefix.Bluetooth:Bluetooth
 Prefix.Busy:Busy
 Prefix.Circumvent:Circumvent
 Prefix.Cleansed:Cleansed
@@ -131,6 +134,7 @@ Prefix.Constricted:Constricted
 Prefix.Damocles:Damocles
 Prefix.Deadlined:Deadlined
 Prefix.DeadlyQuota:Deadly Quota
+Prefix.Degraded:Degraded
 Prefix.Disco:Disco
 Prefix.Diseased:Diseased
 Prefix.Disregarded:Disregarded
@@ -145,6 +149,7 @@ Prefix.Examiner:Examiner
 Prefix.Facilitator:Facilitator
 Prefix.Finder:Finder
 Prefix.Flash:Flash
+Prefix.Focused:Focused
 Prefix.Fool:Fool
 Prefix.Fragile:Fragile
 Prefix.GA:Guardian Angel
@@ -177,6 +182,7 @@ Prefix.Oblivious:Oblivious
 Prefix.Onbound:Onbound
 Prefix.Phantasm:Phantasm
 Prefix.Physicist:Physicist
+Prefix.Priority:Priority
 Prefix.Rascal:Rascal
 Prefix.Reach:Reach
 Prefix.Reroll:Reroll
@@ -200,6 +206,7 @@ Prefix.Taskcounter:Taskcounter
 Prefix.Tiebreaker:Tiebreaker
 Prefix.Tired:Tired
 Prefix.Torch:Torch
+Prefix.Transfer:Transfer
 Prefix.Trainee:Trainee
 Prefix.Truant:Truant
 Prefix.Unbound:Unbound
@@ -400,6 +407,16 @@ BodyguardInfoLong:(Crewmates):\nThe Bodyguard can prevent a kill by sacrificing 
 BodyguardKillsKiller:Bodyguard kills murderer
 BodyguardProtectRadius:Protect Radius
 BodyguardProtected:The Bodyguard protected your target and died for them
+Bouncer:Bouncer
+BouncerInfo:Guard Rooms
+BouncerInfoLong:(Crewmates):\nAs the Bouncer, you may pet to mark the room you're currently in and bounce off players who try to enter it while your ability is active.\n<b><size=125%>✽ Translation ✽</size></b>\n(Crewmates):\nBouncer ke roop mein, tum pet karke apne current room ko mark kar sakte ho aur jab tumhari ability active ho to jo players usme ghusne ki koshish karein unhe bounce off kar sakte ho.
+Bouncer.AbortBouncingIfLeftRoom:Abort Bouncing When Leaving The Room
+Bouncer.WhoGetsBounced:Who Gets Bounced Off
+Bouncer.WhoGetsBouncedOptions.Everyone:Everyone
+Bouncer.WhoGetsBouncedOptions.Impostors:<#ff1919>Impostors</color>
+Bouncer.WhoGetsBouncedOptions.ImpNKNPNE:<#ff1919>Imp</color>/<#ff5500>NK</color>/<#a10e49>NP</color>/<#ffff00>NE</color>
+Bouncer.Suffix:<#00ffa5>Guarding</color> <b>{0}</b>
+Bouncer.Suffix.RemainingSeconds: <#00ffff>({0}s left)</color>
 CameraMan:Camera Man
 CameraManInfo:View Cameras anytime
 CameraManInfoLong:(Crewmates):\nAs the Camera Man, you can vent/pet to instantly teleport to the security room.\n<b><size=125%>✽ Translation ✽</size></b>\n(Crewmates):\nCamera Man ke roop mein, tum vent/pet karke turant security room mein teleport ho sakte ho.
@@ -611,6 +628,19 @@ DetectiveEHRInfo:Gather Info, Solve Murders
 DetectiveEHRInfoLong:(Crewmates):\nAs the Detective, you can write down notes about each crime scene and interrogate suspects.\n\n<color=#ff0000><size=75%>This role currently does not work due to a basis reset issue.</size></color>\n<b><size=125%>✽ Translation ✽</size></b>\n(Crewmates):\nDetective ke roop mein, tum har crime scene ke baare mein notes likh sakte ho aur suspects se interrogate kar sakte ho.\n\n<color=#ff0000><size=75%>Ye role abhi ek basis reset issue ki wajah se kaam nahi kar raha.</size></color>
 AbilityButtonText.Detective:Notes
 SecondaryAbilityButtonText.Detective:Interrogate
+Judge:Judge
+JudgeEHR:Judge
+JudgeEHRInfo:Silence in the courtroom!
+JudgeEHRInfoLong:(Crewmates):\nOverrule a meeting to eject an Impostor.\nIf wrong, you get ejected.
+JudgeTaskRequirementPercentage:Task Unlock
+SpiritGuide:Influencer
+SpiritGuideEHR:Influencer
+SpiritGuideEHRInfo:Send messages to living Crewmates.
+SpiritGuideEHRInfoLong:(Crewmate Ghost):\nSend messages to living Crewmates.
+Influencer:Influencer
+InfluencerInfo:Send messages to living Crewmates.
+InfluencerInfoLong:(Crewmate Ghost):\nSend messages to living Crewmates.
+SpiritGuideCooldown:Message Cooldown
 Detour:Detour
 DetourInfo:Pass Kills Onto Nearest Player
 DetourInfoLong:(Crewmate):\nAs the Detour, all kill button related actions on you will be blocked and instead happen on the closest player to you.\n<b><size=125%>✽ Translation ✽</size></b>\n(Crewmate):\nDetour ke roop mein, tumpe kiye gaye saare kill button related actions block ho jayenge aur iske bajaye tumhare sabse nazdeeki player pe hoyenge.
@@ -747,6 +777,9 @@ EscortInfoLong:(Crewmates):\nAs the Escort, you can role-block a player for a sp
 EscortBlockDuration:Role-Block Duration
 EscortKillButtonText:Role-Block
 EscortTargetHacked:Target successfully role-blocked
+Evader:Evader
+EvaderInfo:You're Invisible During Sabotages
+EvaderInfoLong:(Crewmates):\nAs the Evader, you are invisible during sabotages.\n<b><size=125%>✽ Translation ✽</size></b>\n(Crewmates):\nEvader ke roop mein, tum sabotages ke dauran invisible ho jaate ho.
 Examiner:Examiner
 ExaminerInfo:Gather Info, Solve Murders
 ExaminerInfoLong:(Crewmates):\nGrants Detective abilities for crewmate roles.\n<b><size=125%>✽ Translation ✽</size></b>\n(Crewmates):\nCrewmate roles ke liye Detective abilities deta hai.
@@ -887,6 +920,7 @@ HackerVanillaClientSeesInfoFor:Vanilla clients see admin info notify for
 Helper:Helper
 HelperInfo:Complete Tasks For Others
 HelperInfoLong:(Crewmates):\nAs the Helper, whenever you complete a task, a random crewmate will also have one of their tasks completed.\n<b><size=125%>✽ Translation ✽</size></b>\n(Crewmates):\nHelper ke roop mein, jab bhi tum task complete karte ho, to ek random crewmate ka bhi ek task automatically complete ho jayega.
+Helper.AbilityWorksAfterDeath:Ability Works After Death
 HelperCompletedTaskForYou:The {0} completed a task for you!
 Ignitor:Ignitor
 IgnitorInfo:Light Candles for High Vision
@@ -967,9 +1001,9 @@ JournalistError.ArgumentOutOfRange:The index you provided is out of range. Use <
 JournalistError.IndexOutOfRange:You didn't provide enough arguments.
 JournalistError.InvalidArgument:Invalid argument. Use <b>/cmd note {add/remove/clear/view} [value]</b>
 JournalistError.Unknown:An unknown error occurred.
-Judge:Judge
-JudgeInfo:Silence in the courtroom!
-JudgeInfoLong:(Crewmates):\nThe Judge can judge a player during the meeting. If the target is evil, it's killed; if it's wrong, the Judge dies. Use the <b>/cmd tl [player id]</b> command to judge and <b>/cmd id</b> to view player IDs. Judges can judge all players when they're Madmate.\n<b><size=125%>✽ Translation ✽</size></b>\n(Crewmates):\nJudge meeting ke dauran kisi player ko judge kar sakta hai. Agar target evil hai, to wo mar jayega; agar galat hua, to Judge khud mar jayega. Judge karne ke liye <b>/cmd tl [player id]</b> aur player IDs dekhne ke liye <b>/cmd id</b> use karo. Madmate banne par Judges sabko judge kar sakte hain.
+Prosecutor:Prosecutor
+ProsecutorInfo:Silence in the courtroom!
+ProsecutorInfoLong:(Crewmates):\nThe Prosecutor can prosecute a player during the meeting. If the target is evil, it's killed; if it's wrong, the Prosecutor dies. Use the <b>/cmd tl [player id]</b> command to prosecute and <b>/cmd id</b> to view player IDs. Prosecutors can prosecute all players when they're Madmate.\n<b><size=125%>✽ Translation ✽</size></b>\n(Crewmates):\nProsecutor meeting ke dauran kisi player ko prosecute kar sakta hai. Agar target evil hai, to wo mar jayega; agar galat hua, to Prosecutor khud mar jayega. Prosecute karne ke liye <b>/cmd tl [player id]</b> aur player IDs dekhne ke liye <b>/cmd id</b> use karo. Madmate banne par Prosecutors sabko prosecute kar sakte hain.
 JudgeCanBeMadmate:<color=#f8d85a>Judge</color> can become <color=#ff1919>Madmate</color>
 JudgeCanTrialContagious:Can trial <color=#2E8B57>Contagious</color>
 JudgeCanTrialConverted:Can trial <#ffab1b>Converted</color> players
@@ -1902,6 +1936,7 @@ Frightener:Frightener
 FrightenerInfo:Prevent Players From Reporting
 FrightenerInfoLong:(Impostors):\nAs the Frightener, you can shapeshift into a player to alarm them for some time. Alarmed players can't report bodies (or even call meetings), else they die.\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nFrightener ke roop mein, tum kisi player mein shapeshift karke unhe kuch der ke liye alarm kar sakte ho. Alarmed players bodies report nahi kar sakte (ya meetings bhi call nahi kar sakte), warna wo mar jaate hain.
 Frightener.KillOnEmergencyMeetingCall:Alarmed Players Die When Calling an Emergency Meeting
+Frightener.Suffix:Alarmed players: {0}
 Gambler:Gambler
 GamblerInfo:Each Kill gets you an Effect
 GamblerInfoLong:(Impostors):\nAs the Gambler, a random event happens after each kill you get. These effects can be anywhere between a self-report and an extra sniper shot.\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nGambler ke roop mein, tumhare har kill ke baad ek random event hota hai. Ye effects self-report se lekar ek extra sniper shot tak kuch bhi ho sakte hain.
@@ -1941,6 +1976,10 @@ GangsterRecruitCooldown:Recruit cooldown
 GangsterRecruitLimit:Recruit limit
 GangsterRecruitmentFailure:Target cannot be recruited
 GangsterSuccessfullyRecruited:You successfully recruited a player
+Gatekeeper:Gatekeeper
+GatekeeperInfo:Keep Track Of People In Rooms
+GatekeeperInfoLong:(Impostors):\nAs the Gatekeeper, you may vanish/pet/shapeshift to mark the room you're in. From now, you'll see how many living players are in that room, updated in real time. Dead bodies aren't counted. You can have multiple marked rooms at the same time depending on settings.\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nGatekeeper ke roop mein, tum vanish/pet/shapeshift karke apne current room ko mark kar sakte ho. Ab se, tumhe dikhega ki us room mein kitne zinda players hain, jo real time mein update hota hai. Dead bodies count nahi hoti. Settings ke hisaab se tumhare ek saath multiple marked rooms ho sakte hain.
+Gatekeeper.MaxRoomsMarkedAtOnce:Max Rooms Marked At Once
 Generator:Generator
 GeneratorInfo:Power up the ship
 GeneratorInfoLong:(Impostors):\nAs the Generator, you generate charges every second. You can only kill/vent/shapeshift/sabotage if you have enough charges to do so. You also lose charges while shapeshifted.\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nGenerator ke roop mein, tum har second charges generate karte ho. Tum sirf tab kill/vent/shapeshift/sabotage kar sakte ho jab tumhare paas enough charges hon. Shapeshifted rehte hue bhi tumhare charges kam hote hain.
@@ -2131,6 +2170,7 @@ PenguinSpeedDuringDrag:Speed During Dragging
 PenguinTimerText:Drag Timer
 PenguinVictimCanUseAbilities:Victim Can Use Their Abilities While Being Dragged
 PenguinVictimKill:As the victim of the Penguin/Goose, you cannot interact with others
+PenguinCanVentWhileDragging:Can Vent While Dragging
 Perplexer:Perplexer
 PerplexerInfo:Invert a player's movement controls
 PerplexerInfoLong:(Impostors):\nAs the Perplexer, use your shapeshift menu to select a player. That player will get their movement controls inverted for a certain amount of time.\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nPerplexer ke roop mein, apne shapeshift menu se ek player select karo. Us player ke movement controls ek fixed time ke liye invert ho jayenge.
@@ -2261,6 +2301,9 @@ TimeThiefInfoLong:(Impostors):\nEvery time the Time Thief kills a player, the me
 TimeThiefDecreaseMeetingTime:Lower Meeting Time by
 TimeThiefLowerLimitVotingTime:Minimum Voting Time
 TimeThiefReturnStolenTimeUponDeath:Return Stolen Time Upon Death
+Transposer:Transposer
+TransposerInfo:Swap Players' Appearance
+TransposerInfoLong:(Impostors):\nAs the Transposer, you can select 2 players using your shapeshift menu to forcefully shapeshift them into each other for some time.\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nTransposer ke roop mein, tum apne shapeshift menu se 2 players select karke unhe forcefully kuch der ke liye ek-doosre mein shapeshift kar sakte ho.
 Trapster:Trapster
 TrapsterInfo:Start a killing chain
 TrapsterInfoLong:(Impostors):\nAs the Trapster, you can vanish/pet to create a fake dead body. Anyone who reports this body will die, and depending on settings, the body will be reported.\n\n(Legacy Version):\nIn the game, the Trapster kills a player and then puts a trap on their body. If another player reports the dead body and it has the Trapster's trap on it, the player who reports it will die instantly without the body getting reported. The player killed by the Trapster's trap will also become a Trapster. This chain reaction continues until no more players are left to become Trapsters. However, the Trapster will die immediately after making a kill. It's worth noting that the Trapster's own dead body cannot trigger their trap.\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nTrapster ke roop mein, tum vanish/pet karke ek fake dead body bana sakte ho. Jo bhi is body ko report karega wo mar jayega, aur settings ke hisaab se, body report ho jayegi.\n\n(Legacy Version):\nGame mein, Trapster ek player ko kill karta hai aur phir unki body pe trap laga deta hai. Agar koi aur player us dead body ko report kare aur usme Trapster ka trap laga ho, to report karne wala player body report hue bina turant mar jata hai. Trapster ke trap se mara hua player bhi Trapster ban jata hai. Ye chain reaction tab tak chalta hai jab tak koi aur player Trapster banne ke liye bacha na ho. Lekin, kill karne ke turant baad Trapster khud mar jata hai. Ye bhi dhyan rahe ki Trapster ki khud ki dead body apna trap trigger nahi kar sakti.
@@ -2272,6 +2315,10 @@ TwisterInfo:Swap all players' positions
 TwisterInfoLong:(Impostors):\nAs the Twister, you can use vanishing/petting to swap the position of all players randomly.\n\nThe Twister itself will not swap places with anyone, and players who are in vents cannot be teleported.\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nTwister ke roop mein, tum vanish/pet use karke saare players ki position randomly swap kar sakte ho.\n\nTwister khud kisi ke saath swap nahi hoga, aur jo players vents mein hain unhe teleport nahi kiya ja sakta.
 TwisterButtonText:Twist
 TwisterCooldown:Twist Cooldown
+Tyrant:Tyrant
+TyrantInfo:Degrade players
+TyrantInfoLong:(Impostors):\nAs the Tyrant, you can mark a player with your Kill button, and when a meeting is called, the player will get the Degraded addon, which subtracts 1 from their total amount of votes. The Tyrant sees all Degraded players in black names. When the Tyrant dies, all players lose the Degraded addon. Double-click to kill normally.\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nTyrant ke roop mein, apne Kill button se kisi player ko mark karo, aur jab meeting call hogi, to us player ko Degraded addon mil jayega, jo unke total votes mein se 1 kam kar deta hai. Tyrant ko saare Degraded players ke naam black mein dikhte hain. Jab Tyrant marta hai, to saare players Degraded addon kho dete hain. Normally kill karne ke liye double-click karo.
+TyrantButtonText:Degrade
 Undertaker:Undertaker
 UndertakerInfo:Take bodies wherever you want to
 UndertakerInfoLong:(Impostors):\nAs the Undertaker, you can mark your target using your kill button, then vanish/pet to kill them. However, the person you assassinate will teleport to your location when you shapeshift, so their body will be wherever you are! Use this well to hide bodies!\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nUndertaker ke roop mein, apne kill button se apna target mark karo, phir unhe kill karne ke liye vanish/pet karo. Lekin, jise tum assassinate karte ho wo tumhare shapeshift karte hi tumhari location pe teleport ho jata hai, isliye unki body wahin hogi jahan tum ho! Isse bodies chupane ke liye achhe se use karo!
@@ -2823,7 +2870,6 @@ LawyerVision:<color=#008080>Lawyer</color> Vision
 Magician:Magician
 MagicianInfo:Play your cards to win
 MagicianInfoLong:(Neutral):\nAs the Magician, you get a card after each kill you make. Whenever you get a card, a message will appear with its description and effect.\n\nTo play a card, call any sabotage (not doors) (the sabotage won't actually be called), or use the Pet button if the setting is on.\n<b><size=125%>✽ Translation ✽</size></b>\n(Neutral):\nMagician ke roop mein, tumhare har kill ke baad tumhe ek card milta hai. Jab bhi tumhe card milta hai, uski description aur effect ke saath ek message aata hai.\n\nCard play karne ke liye, koi bhi sabotage call karo (doors ke alawa) (asal mein sabotage nahi hoga), ya agar setting on hai to Pet button use karo.
-Magician-GetIdToDesc-1:Slows down everyone nearby for some time.
 Magician-GetIdToDesc-2:Offsets your kill cooldown.
 Magician-GetIdToDesc-3:Teleports you to a random vent.
 Magician-GetIdToDesc-4:Use twice to mark 2 positions. Going near a marked position teleports you to the other.
@@ -3510,6 +3556,11 @@ Timelord:Timelord
 TimelordInfo:Refresh or reset cooldowns; kill
 TimelordInfoLong:(Coven):\nUse your ability on a Coven member to refresh their cooldown (set it to 0). Use your ability on a non-Coven member to reset their cooldown. When enhanced by the Necronomicon, you can kill and also reduce meeting time upon making a kill.\n<b><size=125%>✽ Translation ✽</size></b>\n(Coven):\nKisi Coven member pe apni ability use karke unka cooldown refresh karo (0 pe set karo). Kisi non-Coven member pe apni ability use karke unka cooldown reset karo. Necronomicon se enhance hone par, tum kill kar sakte ho aur kill karte hi meeting time bhi kam kar sakte ho.
 Timelord.TimeStolenWithEachKill:Time stolen with each kill
+Tundra:Tundra
+TundraInfo:Freeze players to their death
+TundraInfoLong:(Coven):\nSelect your target through your kill button. They'll instantly freeze in place, be unable to report, and receive the frigid countdown. If a meeting gets called before it expires, your target survives and their effects neutralize, otherwise, they die when the countdown ends.\n\nWith the Necronomicon, you switch to killing directly, which also applies your ability to all nearby players.
+Tundra.FrigidCountdown:Frigid countdown
+Tundra.FreezeRange:Range of freezing after direct kills
 VoodooMaster:Voodoo Master
 VoodooMasterInfo:Redirect abilities, kill with Necronomicon
 VoodooMasterInfoLong:(Coven):\nForce someone to use their ability on themselves or generally (like Tornado or Camouflager). Upon gaining the Necronomicon, you will also kill the target.\n<b><size=125%>✽ Translation ✽</size></b>\n(Coven):\nKisi ko force karo ki wo apni ability khud pe ya generally use kare (Tornado ya Camouflager ki tarah). Necronomicon milne ke baad, tum target ko kill bhi kar doge.
@@ -3597,6 +3648,9 @@ BlockedInfoLong:(Add-ons):\nYou cannot move between vents. You can still enter a
 Bloodlust:Bloodlust
 BloodlustInfo:You can kill
 BloodlustInfoLong:(Add-ons):\nYou can kill. You are a neutral killer while keeping your role's ability (as much as host-only limitations allow).\nIf your role has an ability to be used through the kill button, you can single-click to use your ability and double-click the kill button to kill.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nTum kill kar sakte ho. Tum apne role ki ability rakhte hue (jitna host-only limitations allow karein) ek neutral killer ban jaate ho.\nAgar tumhare role ki ability kill button se use hoti hai, to tum single-click se apni ability use kar sakte ho aur double-click se kill button se kill kar sakte ho.
+Bluetooth:Bluetooth
+BluetoothInfo:You know when your teammate dies
+BluetoothInfoLong:(Add-ons):\nWhen your teammate dies, you will see a red flash paired with a Reactor Sabotage alarm sound.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nJab tumhara teammate marta hai, to tumhe ek red flash dikhega saath mein ek Reactor Sabotage alarm sound.
 Busy:Busy
 BusyInfo:You have more tasks
 BusyInfoLong:(Add-ons):\nYou have more tasks.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nTumhare paas zyada tasks hain.
@@ -3668,6 +3722,9 @@ Deadlined.SafeTime:<size=80%><#00ffa5>Safe time:</color> <b>{0}</b>s</size>
 DeadlyQuota:Deadly Quota
 DeadlyQuotaInfo:You don't win if you didn't kill enough
 DeadlyQuotaInfoLong:(Add-ons):\nDeadly Quota is an add-on that only impostors can get. The holder of this add-on will need to get a specified number of kills (or more) to be able to win. If their win condition triggers before getting a required amount of kills, the player loses even if they were supposed to win.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nDeadly Quota ek aisa add-on hai jo sirf impostors ko mil sakta hai. Is add-on wale player ko jeetne ke liye ek specified number of kills (ya usse zyada) karne honge. Agar required amount of kills se pehle unka win condition trigger ho jaaye, to wo haar jaate hain, chahe unhe jeetna hi kyun na hota.
+Degraded:Degraded
+DegradedInfo:You lost one of your votes
+DegradedInfoLong:(Add-ons):\nDegraded players were degraded by the Tyrant. When you vote, your vote count will be subtracted by 1. If the Tyrant who degraded you dies, you lose this add-on.
 Disco:Disco
 DiscoInfo:You continuously change colors
 DiscoInfoLong:(Add-ons):\nYou change your skin color every few seconds.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nTumhara skin color har kuch second mein change hota hai.
@@ -3719,6 +3776,9 @@ Flash:Flash
 FlashInfo:You're faster
 FlashInfoLong:(Add-ons):\nThe Flash is faster by default.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nFlash default se hi fast hota hai.
 FlashSpeed:<color=#ff8400>Flash</color> Speed
+Focused:Focused
+FocusedInfo:You Bypass On-Death Effects
+FocusedInfoLong:(Add-ons):\nAs a Focused player, you aren't affected by on-death effects, such as Bane, Bewilder, Beartrap, etc.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nFocused player ke roop mein, tum on-death effects se affect nahi hote, jaise Bane, Bewilder, Beartrap, etc.
 Fool:Fool
 FoolInfo:You can't fix lights & comms
 FoolInfoLong:(Add-ons):\nYou can't fix Lights and Comms sabotages. Note: Technician can't be Fool.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nTum Lights aur Comms sabotages fix nahi kar sakte. Note: Technician Fool nahi ban sakta.
@@ -3839,6 +3899,9 @@ OnboundInfoLong:(Add-ons):\nWith the Onbound add-on, you cannot be guessed in me
 Physicist:Physicist
 PhysicistInfo:Grants Portable Vitals Access
 PhysicistInfoLong:(Add-ons):\nGrants portable vitals access for crewmate Roles.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nCrewmate Roles ke liye portable vitals access deta hai.
+Priority:Priority
+PriorityInfo:Gets Necronomicon First
+PriorityInfoLong:(Add-ons):\nCan only be assigned to Coven roles who can receive Necronomicon. As the Priority, you will always receive the Necronomicon first, even if there is a Coven Leader. If multiple Priorities are present, one will be picked at random to get the Necronomicon first.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nSirf un Coven roles ko assign ho sakta hai jinhe Necronomicon mil sakta hai. Priority ke roop mein, tumhe hamesha sabse pehle Necronomicon milega, chahe Coven Leader bhi ho. Agar multiple Priorities maujood hon, to random se ek ko sabse pehle Necronomicon milega.
 Rascal:Rascal
 RascalInfo:You appear evil in some cases
 RascalInfoLong:(Add-ons):\nAs the Rascal, you can die to the Sheriff, and Snitch can find you if Snitch can find madmates.\n\nOnly assigned to Crewmates, cannot be assigned by the Merchant.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nRascal ke roop mein, tum Sheriff ke haathon mar sakte ho, aur agar Snitch madmates dhoond sakta hai to Snitch tumhe dhoond sakta hai.\n\nSirf Crewmates ko assign hota hai, Merchant se assign nahi ho sakta.
@@ -3940,6 +4003,9 @@ TorchInfo:You have a higher vision!
 TorchInfoLong:(Add-ons):\nOnly Crewmates will get Torch, who have increased vision and may not be affected by Lights Sabotage.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nSirf Crewmates ko Torch milega, jinki vision badhi hui hoti hai aur ho sakta hai Lights Sabotage unhe affect na kare.
 TorchAffectedByLights:<color=#eee5be>Torch</color>'s vision is affected by Lights Sabotage
 TorchVision:<color=#eee5be>Torch</color> Vision
+Transfer:Transfer
+TransferInfo:Transfer Between Vents
+TransferInfoLong:(Add-ons):\nAs the Transfer, whenever you step on a vent, you teleport to a random vent.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nTransfer ke roop mein, jab bhi tum kisi vent pe step karte ho, to tum kisi random vent pe teleport ho jaate ho.
 Trainee:Trainee
 TraineeInfo:You Can't Vent/Sabotage/SS/Pet/Vanish Round 1
 TraineeInfoLong:(Add-ons):\nYou can't vent, sabotage, shapeshift, or pet on the first round.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nTum pehle round mein vent, sabotage, shapeshift, ya pet nahi kar sakte.
@@ -4198,6 +4264,7 @@ DoingTasksIsPointlessInThisGameMode:Look, I see that you're a very diligent crew
 NToCheckGameModeSettings:Type <b>/n</b> to view the settings for this game mode
 Standard:Standard
 ModeStandard:Gamemode: Standard
+StandardInfo:Classic gameplay with custom roles
 BedWars:BED WARS
 ModeBedWars:Gamemode: Bed Wars
 ModeDescribe.BedWars:In the Bed Wars gamemode, players are split into teams. Each team has a bed. If a team's bed is destroyed, all players in that team can no longer respawn. The goal is to destroy all other teams' beds (via Pet button) and be the last team alive.\n\nYou can buy items (blocks, weapons, tool, etc.) and team upgrades (heal pool, haste, trap, etc.) in shops from the resources (iron, gold, diamond, emerald) you can collect from the generators on the map. These are useful for protecting the bed with various layers to make it harder to break it, increase your attack damage, increase your defense, or give you or your team various abilities.\n\nIn the beginning, there's a grace period, where no attacks are allowed, and players can't leave their own base.\n\nEach player has an inventory with all of their items. Cycle through the slots using the Vanish button or by typing the number of the slot in the chat (ex. '5'). Use weapons through the kill button, other items via Pet. To start breaking someone's bed, Pet. Make sure to always have the correct item selected in your inventory (blocks when you protect the bed, tools when you break beds, etc.).\nYou can break beds with anything, but using the correct tool for each layer will make the process significantly faster.\n\nIf you die, you will respawn after a few seconds, unless your bed is broken. If your bed is broken, you will not respawn anymore.
@@ -4426,12 +4493,18 @@ FFA_TeamMode:Enable Team Mode
 FFA_TeamNumber:Number of Teams
 HideAndSeek:HIDE AND SEEK
 ModeHideAndSeek:Gamemode: Hide And Seek
+ModeShiftAndSeek:Gamemode: Shift And Seek
+HideAndSeekInfo:Custom HNS gameplay with unique roles
 ModeDescribe.HideAndSeek:In the Hide And Seek gamemode, seekers have to kill all hiders, while hiders have to complete all tasks without being killed in order to win.\nIf the time limit reaches 0, hiders win.\nIf everyone apart from the Seekers die, the Seekers win.\n\nRoles: Hider, Seeker, Fox, Troll, Jumper, Detector, Jet, Dasher, Locator, Venter, Agent, Taskinator
 GameModeTutorial.HideAndSeek:<size=90%>The current game mode is <#345eeb>Hide And Seek (Modded)</color>.</size>\n<size=80%>Seekers must kill all hiders to win,\nhiders must complete tasks to lower the timer.\nIf the time limit ends, hiders win.</size>
+HNS.CrewmateRoles:HIDER ROLES
+HNS.ImpostorRoles:SEEKER ROLES
+HNS.NeutralRoles:NEUTRAL ROLES
 HNS.DangerMeter:Show (Custom) Danger Meter
 HNS.MaxNeutrals:<#0000ff>Maximum</color> Number of <#ffab1b>Neutrals</color>
 HNS.MinNeutrals:<#00ffff>Minimum</color> Number of <#ffab1b>Neutrals</color>
 HNS.PlayersSeeRoles:Players See Each Other's Roles
+HNS.ShiftAndSeek:SHIFT AND SEEK
 HNS.TaskCount:Tasks:
 HideAndSeek_MaxGameTime:Maximum Game Length
 TimeDecreaseOnCommonTaskComplete:When Completing a Common Task, Reduce the Game Time by
@@ -4439,6 +4512,7 @@ TimeDecreaseOnLongTaskComplete:When Completing a Long Task, Reduce the Game Time
 TimeDecreaseOnOtherTaskComplete:When Completing a Task That Doesn't Fit Any Category, Reduce the Game Time by
 TimeDecreaseOnShortTaskComplete:When Completing a Short Task, Reduce the Game Time by
 TimeDecreaseOnSituationalTaskComplete:When Completing a Situational Task, Reduce the Game Time by
+HNSSeekers:The <#ff1919>Seekers</color> are: {0}
 SeekerCanVent:Seeker Can Vent
 SeekerSpeed:Seeker Speed
 SeekerVision:Seeker Vision
@@ -4470,6 +4544,7 @@ FoxInfo:Survive until the end to win
 FoxInfoLong:Survive until the end to win\n<b><size=125%>✽ Translation ✽</size></b>\nJeetne ke liye end tak survive karo
 FoxSpeed:Fox Speed
 FoxVision:Fox Vision
+FoxHasVitals:Fox has Vitals
 Hider:Hider
 HiderInfo:Complete tasks and survive until the end
 HiderInfoLong:Complete tasks and survive until the end\n<b><size=125%>✽ Translation ✽</size></b>\nTasks complete karo aur end tak survive karo
@@ -4514,6 +4589,20 @@ VenterInfo:Use vents to catch Hiders
 VenterInfoLong:Use vents to catch Hiders\n<b><size=125%>✽ Translation ✽</size></b>\nHiders ko pakadne ke liye vents use karo
 VenterSpeed:Venter Speed
 VenterVision:Venter Vision
+Disguiser:Disguiser
+DisguiserInfo:Shapeshift!
+DisguiserInfoLong:Shapeshift!\n<b><size=125%>✽ Translation ✽</size></b>\nShapeshift karo!
+DisguiserSpeed:Disguiser Speed
+DisguiserVision:Disguiser Vision
+DisguiserCanOnlyKillShapeshiftTarget:Can Only Kill The Current Shapeshift Target
+DisguiserPenaltyForWrongKillAttempt:Penalty For Wrong Kill Attempts
+DisguiserPFWKA.BlockKill:Block Kill
+DisguiserPFWKA.Suicide:Suicide
+DisguiserPFWKA.ResetKillCooldown:Reset Kill Cooldown
+DisguiserToleranceBeforeSuicide:Tolerance (= number of wrong kill attempts allowed before suiciding)
+DisguiserResetKillCooldownTo:Reset Kill Cooldown To
+DisguiserShapeshiftCooldown:Disguiser Shapeshift Cooldown
+DisguiserShapeshiftDuration:Disguiser Shapeshift Duration
 HotPotato:HOT POTATO
 ModeHotPotato:Gamemode: Hot Potato
 ModeDescribe.HotPotato:In the Hot Potato gamemode, one player always has the hot potato, and they can pass it to anyone by going near someone. Each X seconds (X is set by the host), the player who holds the hot potato dies. The last player alive wins!\n\nNote: You cannot pass the hot potato to the player that just gave it to you (their name is colored in cyan, it means they cannot get the hot potato) unless there are only 2 players left.
@@ -8149,6 +8238,8 @@ DoomTag.BaseKillCooldown:Base Kill Cooldown
 DoomTag.PunishmentMode:Wrong Kill Punishment
 DoomTag.PunishSuicide:Suicide
 DoomTag.PunishLowerVision:Lower Vision
+DoomTag.PunishFreeze:Freeze
+DoomTag.FreezeDuration:Freeze Duration
 DoomTag.LowerVisionMultiplier:Lowered Vision Multiplier
 DoomTag.FrenzyPlayerCount:Players to Trigger Frenzy Mode
 DoomTag.FrenzyKillCooldown:Frenzy Mode Kill Cooldown
@@ -8159,6 +8250,7 @@ DoomTag.FrenzyModeActivated:<color=#ff6600>Frenzy Mode! Speed up and kill faster
 DoomTag.FrenzyModeHUD:FRENZY
 DoomTag.WrongKillSuicide:<color=#ff0000>Wrong target! You committed suicide.</color>
 DoomTag.WrongKillLowerVision:<color=#ff0000>Wrong target! Your vision has been reduced.</color>
+DoomTag.WrongKillFreeze:<color=#ff0000>Wrong target! You are frozen.</color>
 SoloPVP:SOLO PVP
 ModeSoloPVP:Gamemode: Solo PVP
 ModeDescribe.SoloPVP:In the Solo PVP game mode, everyone has HP and can use their kill button to cause damage on other players. When a player's health reaches 0, they 'die' and respawn after a few seconds. The player(s) with the highest number of kills win(s) at the end of the game.
@@ -8340,7 +8432,7 @@ TMG.Suffix.YourPick:Picking Number: {0}
 8BallResponse.19:This is the dumbest thing I've heard all day. Yes.
 AAWarning:<#ffff00>You must move away from this device or you die!</color>
 Admin:Admin
-AdminTag:<font="NotoSansJP-Regular SDF"><color=#7A0000>⚠ <color=#9E000E>A<color=#BC0918>D<color=#D61C1C>M<color=#F13030>I<color=#FF5A5A>N <color=#FF9A9A>⚠ || </color></font>
+AdminTag:<font="NotoSansJP-Regular SDF"><color=#430F12>♡ <color=#6A1C15>A<color=#912617>D<color=#B53317>M<color=#D64916>I<color=#ED6C16>N <color=#F78518>♡ <color=#FD991B>|<color=#FF9F1C>| </color></font>
 AdminUnmuted:Admin {0} has unmuted {1}.
 AprilFoolsMode:April Fools Mode
 PlayerInfo:Player Info
@@ -8618,6 +8710,8 @@ Achievement.YoureMyFriendNow:You're My Friend Now
 Achievement.YoureMyFriendNow.Description:Recruit anyone as Gangster/Jackal/Infection/Virus/Cultist
 Achievement.YoureTooLate:You're Too Late
 Achievement.YoureTooLate.Description:As Pestilence, have a killer try to kill you, but unsuccessfully for them
+BasicSettings:Basic Settings
+GameModeSettings:Game Mode Settings
 TabGroup.VanillaSettings:Vanilla Settings
 TabGroup.SystemSettings:System Settings
 ModLanguage:Mod Language
@@ -8629,10 +8723,11 @@ Polish:Polish
 Arabic:Arabic
 Slovak:Slovak
 Romanian:Romanian
-Serbian:Serbian
+LatinSerbian:Latin Serbian
 Vietnamese:Vietnamese
 Belarusian:Belarusian
 Turkish:Turkish
+CyrillicSerbian:Cyrillic Serbian
 KickLowLevelPlayer:Kick players whose level is lower than
 KickBecauseLowLevel:<b>{0}</b> was kicked because their level was too low
 KickMobilePlayer:Kick mobile players
@@ -8698,6 +8793,7 @@ SuffixMode.Version:Version
 SuffixModeText.AutoHost:Auto-hosting
 SuffixModeText.DoNotKillMe:Don't kill me
 SuffixModeText.NoAndroidPlz:No phones please
+HideHostText:Hide 'EHR-Host' Text
 HideGameSettings:Hide Game Settings
 DIYGameSettings:Enable only custom /n messages
 PlayerCanSetColor:Players can use the /color command
@@ -8762,7 +8858,6 @@ AGMR.Poll:Player-Voted (/gmpoll)
 GameMode:Game Mode
 AGMR.Slot.RandomGroupId:Number/ID of the random group to use for choosing the game mode for this slot/game
 AGMR.Slot.Count:How many times should we repeat this?
-MenuTitle.AGMR.RandomGroup:Random Group {index}
 AGMR.RandomGroup.GMChance:Chance of selecting {gm}
 TabGroup.GameSettings:Mod Settings
 MenuTitle.Ejections:★ Ejection ★
@@ -8937,6 +9032,7 @@ WhenSkipVoteIgnoreFirstMeeting:Ignore the First Meeting
 WhenSkipVoteIgnoreNoDeadBody:Ignore When No Dead Body
 WhenSkipVoteIgnoreEmergency:Ignore at Emergency Meetings
 MenuTitle.GameCommands:Game Commands
+EnableAnagramCommand:Enable use of /anagram
 AnagramLanguage:Anagram Word Language
 AnagramLang.Auto:Auto (System Language)
 AnagramLang.English:English
@@ -8954,6 +9050,8 @@ AnagramDiff.MediumEasy:Medium-Easy
 AnagramDiff.Medium:Medium
 AnagramDiff.MediumHard:Medium-Hard
 AnagramDiff.Hard:Hard
+Additional8BallResponses:Enable Additional /8ball Responses
+UseOGResponses:Keep using Original /8ball Responses
 MenuTitle.Other:★ Different ★
 LadderDeath:Fall From Ladders
 LadderDeathChance:Fall To Death Chance
@@ -8970,6 +9068,8 @@ DynamicTaskCountColor:Dynamic Task Count Color
 ShowTaskCountWhenAlive:Show Task Count When Alive
 ShowTaskCountWhenDead:Show Task Count When Dead
 IntegrateNaturalDisasters:Integrate the Natural Disasters game mode into the current game mode
+NDIntegrationShort:Integrate\nNatural\nDisasters
+MenuDescription.GameModes:Choose which game mode you want to play.
 EnableGameTimeLimit:Enable Game Time Limit (Expired = No One Wins)
 GameTimeLimit:Game Time Limit
 GameTimerEnded:Game Time Limit Ended
@@ -9050,6 +9150,7 @@ AnonymousBodies:Anonymous Bodies
 EveryoneSeesDeadPlayersRoles:Everyone Sees Dead Players' Roles
 UsePhantomBasis:Use Vanish Button (Phantom basis) as Ability Trigger
 UsePhantomBasisForNKs:Even for <#ffab1b>Neutral</color> <#ff1919>Killing</color> (Desynced) roles <#ffff00>(EXPERIMENTAL)</color>
+UseJudgeAbilityAsTrigger:Use Judge Ability in Meetings to Select Targets Instead of Commands/Votes
 UseMeetingShapeshift:Use Shapeshift Menu in Meetings to Select Targets Instead of Commands/Votes
 UseMeetingShapeshiftForGuessing:Even For Guessing (can cause frequent disconnects) (EXTREMELY EXPERIMENTAL ALPHA VERSION)
 EveryoneCanVent:Everyone Can Vent
@@ -9473,6 +9574,7 @@ CommandDescription.Select:Select your impostor partner and their role.
 CommandDescription.SetRole:Set a player's role/add-on for the next game
 CommandDescription.Spectate:Makes you a spectator for the next game. You should just enable Game Master as the host.
 CommandDescription.Start:Starts the game
+CommandDescription.StartNow:Starts the game immediately, without the countdown
 CommandDescription.Summon:Summon a player to kill for you as the Summoner
 CommandDescription.Swap:Set a (vote-) swap target as the Swapper
 CommandDescription.TimeLimit:Show the remaining game time (when the time limit is enabled)
@@ -9556,6 +9658,7 @@ CommandForms.LastResult:l,lastresult
 CommandForms.Level:level
 CommandForms.MTHY:mt,hy
 CommandForms.MapPoll:mp,mpoll,pollm,mappoll
+CommandForms.Mark:mark
 CommandForms.Medium:ms,mediumship,medium
 CommandForms.MessageWait:mw,messagewait
 CommandForms.Mute:mute
@@ -9586,6 +9689,7 @@ CommandForms.Select:select
 CommandForms.SetRole:setrole,setaddon
 CommandForms.Spectate:spectate
 CommandForms.Start:start
+CommandForms.StartNow:startnow
 CommandForms.Summon:summon
 CommandForms.Swap:sw,swap,st
 CommandForms.TimeLimit:til,timelimit
@@ -9698,6 +9802,7 @@ DeathReason.Bite:Bitten
 DeathReason.Bugged:Bugged
 DeathReason.Bombed:Exploded
 DeathReason.Collapsed:Collapsed
+DeathReason.Collected:Collected
 DeathReason.Consumed:Consumed
 DeathReason.Curse:Cursed
 DeathReason.Cursed:Cursed
@@ -9716,6 +9821,7 @@ DeathReason.Execution:Executed
 DeathReason.Fall:Fall
 DeathReason.FollowingSuicide:Heartbroken
 DeathReason.Frightened:Frightened
+DeathReason.Frozen:Frozen
 DeathReason.Gambled:Guessed
 DeathReason.Hack:Hacked
 DeathReason.Hex:Hexed
@@ -9735,7 +9841,6 @@ DeathReason.Negotiation:Negotiation
 DeathReason.OutOfOxygen:Out Of Oxygen
 DeathReason.Overtired:Overtired
 DeathReason.Patrolled:Patrolled
-DeathReason.PissedOff:Destroyed
 DeathReason.Poison:Poisoned
 DeathReason.Quantization:Quantization
 DeathReason.RNG:RNG
@@ -10096,7 +10201,7 @@ MinTasksToActivateAbility:Minimum Number of Tasks Completed to Activate Ability
 ModBrokenMessage:The MOD file is damaged.\nPlease reinstall.
 ModdedClient:Modded Client
 ModeratorMuted:Moderator {0} has muted {1} for <#00ffa5>{2}</color> seconds.
-ModeratorTag:<font="NotoSansJP-Regular SDF"><color=#03045E>♡ <color=#01448E>M<color=#007FBA>o<color=#00A2CD>d<color=#27C0DE>s <color=#7AD9EB>♡ <color=#A7E6F3>|<color=#CAF0F8>| </color></font><color=#CAF0F8>
+ModeratorTag:<font="NotoSansJP-Regular SDF"><color=#03045E>♡ <color=#01448E>M<color=#007FBA>o<color=#00A2CD>d<color=#27C0DE>s <color=#7AD9EB>♡</color></font><color=#CAF0F8>
 Modifier:\nModifier: 
 Modifiers:\nModifiers: 
 MurderHelp:Command: <b>/cmd tl [player ID]</b>\nYou can see the players' IDs before the players' names.\nOr use <b>/cmd id</b> to view the list of all player IDs.
@@ -10142,7 +10247,6 @@ PressF1ShowMainRoleDes:F1: Show Full Role/Add-ons Info\n<size=60%>On the joystic
 PromotedSKCanRecruit:New <color=#00b4eb>Jackal</color> can recruit new <color=#00b4eb>Sidekick</color>
 DownloadingPreset:Downloading preset....
 PresetApplied:Preset applied successfully!
-Promt.ApplyPreset:<#ffff00>⚠ WARNING ⚠</color>\nApplying this preset <b><u>OVERRIDES</u> your current preset</b>! Back it up if you need it or switch to an unused preset slot. It will be permanently deleted!\nDo you wish to proceed?
 Promt.EnableAllRoles:Enable all roles and add-ons?<size=80%>\n\n<b>Yes</b> - Enable all roles and add-ons\n<b>No</b> - Enter the quick setup dialog of roles and add-ons</size>
 Promt.EnableRole:<size=60%>({0}/{1}) {2}\n</size><size=80%>Enable {3}?</size><size=60%>\n\n{4}</size>
 Promt.ResetAllOptions:Are you sure you want to reset all options? This action is irreversible and may take few minutes.
@@ -10209,6 +10313,14 @@ ShortTeamName.Coven:Coven
 ShortTeamName.Crewmate:Crew
 ShortTeamName.Impostor:Imp
 ShortTeamName.Neutral:Neut
+ShortTabName.ImpostorRoles:IMPOSTORS
+ShortTabName.CrewmateRoles:CREWMATES
+ShortTabName.NeutralRoles:NEUTRALS
+ShortTabName.CovenRoles:COVEN
+ShortTabName.Addons:ADD-ONS
+ShortTabName.OtherRoles:GHOSTS
+ShortTabName.HNSRoles:HNS ROLES
+BackToList:BACK TO LIST
 ShowArrows:Has Arrows pointing toward bodies
 ShowResults:Show Results
 ShowSpecificRole:Know specific roles on Task Completion
@@ -10247,7 +10359,8 @@ UsePetInsteadOfKillButton:Use Pet Button As Kill Button
 UseVoteCancelling:Use Vote Cancelling Method instead of Commands
 UseVoteCancellingAfterVote:Can Vote Normally After Using Ability (Vote)
 UsesMeetingShapeshiftNotice:<#ffff00>⚠ As this role, instead of commands and votes, you need to use the shapeshift menu in meetings to select your target!</color>
-VIPTag:<font="NotoSansJP-Regular SDF"><color=#3A0CA3>☆ <color=#710A58>V<color=#B400D4>I<color=#E100FF>P <color=#F9198D>☆ <color=#FF39AC>|<color=#FF85C1>| </color></font>
+UsesJudgeAbilityAsTriggerNotice:<#ffff00>⚠ As this role, instead of commands and votes, you need to 'judge' your selected target!</color> <size=70%>(They won't actually be judged. This is just an ability trigger!)</size>
+VIPTag:<font="NotoSansJP-Regular SDF"><color=#3A0CA3>☆ <color=#710A58>V<color=#B400D4>I<color=#E100FF>P <color=#F9198D>☆</color></font>
 VanillaCrewmateCannotBeGuessed:Crewmate role cannot be guessed
 VengefulCanVent:<color=#ba2749>Vengeful Romantic</color> Can Vent
 VengefulKCD:<color=#ba2749>Vengeful Romantic</color> Kill Cooldown
@@ -10341,6 +10454,7 @@ AfterTime:After Time
 AlliesKnowCrewpostor:Known to <color=#ff1919>Impostors</color>
 AmOblivious:You are <color=#424242>Oblivious</color>, meaning you cannot report bodies
 Anagram:The scrambled word is <b>{0}</b>! Guess the original word! (Hint: It starts with the letter <b>{1}</b>!)
+AnagramDisabled:<#ff0000>X</color> The /anagram command is disabled in this lobby.
 AnalyzeCD:Analyze Cooldown
 AnalyzeDur:Analyze Duration
 AnalyzerCD:Analyze Cooldown
@@ -10621,6 +10735,7 @@ UntilNextReveal:Until Next Reveal
 Untouched:Global Setting Decides
 UploadPreset:Upload current preset to database
 UploadPresetHeader:Upload & Publish
+LocalPresets:Local Presets
 UseLegacyVersion:Use Legacy Version
 UsesPetInsteadOfKillNotice:<#ffff00>⚠ As this role, you need to use your pet button as your kill button!</color>
 VengefulHasImpVision:<color=#ba2749>Vengeful Romantic</color> Has <#ff1919>Impostor</color> Vision
@@ -10733,90 +10848,7 @@ RoleSubCategoryLimitOptions.Neutral_Pariah.Max:Maximum Neutral Pariah Roles
 RoleSubCategoryLimitOptions.Neutral_Pariah.Min:Minimum Neutral Pariah Roles
 CovenInfoDescription:The Coven is a Team of 1-4 people, after 3 meetings (amount replaced with hosts settings) a random Member of the Coven will gain the Necronomicon. With the Necronomicon, that Coven Member may kill normally and also has a stronger ability. After the Necronomicon was given to the first member, every meeting after will give it to another until all members of the Coven have it. Most roles in this faction are also Support oriented, meaning that they need Teamwork and coordination to work perfectly together.\n\nThe Necronomicon is an ability buff owned by a single member of the Coven. The Necronomicon goes to a different Coven member after every meeting, and for that round will buff their role's ability. Most Coven roles will state in their description what the Necronomicon buffs in their role.\n\n<size=50%>Credit to mystic_haze2 on Discord for writing the first paragraph</size>
 NeutralInfoDescription:Neutrals do not belong to Crewmates or Impostors, and they win on their own terms. Each type of neutral wins in a different way. Neutrals work for themselves and have specific conditions depending on their role on how to win.\n\n<b>Neutral Benigns</b> win when their specific conditions are completed, each role having different conditions necessary to win. They do not trigger the game to end, meaning they must wait until the Crewmates, Impostors, Coven, or another Neutral to win the game and win along with them. \n\n<b>Neutral Evils</b> also have their own specific conditions to win, much like the Neutral Benigns. However, when they complete their objectives to win the game, they end the game and win without Crewmates, Coven, or Impostors- also called 'stealing the win'.\n\n<b>Neutral Killers</b> are neutrals who can kill, much like Impostors, but do not work with the Impostors. Most of the Neutral killers work on their own, although some can recruit other players to work with them. They win the game by killing off all the Impostors, Cremwates, Coven, and other Neutrals, until they are the only player remaining.\n\n<b>Neutral Pariah</b> roles are much like Neutral Benign roles, however their main objective is to make sure Crewmates do not win. If any team other than the Crewmates win, said Neutral Pariah role will win along with the winning team. They have special abilities to try and harm the crewmates.
-EHRConsentPopUp:<size=2.0>Welcome to Endless Host Roles!</size>\n\n<size=1.3>By playing online with this mod, you acknowledge that certain technical and gameplay data may be processed in connection with mod services and platform interactions.\n\n> <link="https://github.com/Gurge44/EndlessHostRoles#privacy-policy">Privacy Policy</link> - Covers what information is collected, how it is used, and under what circumstances it may be retained or acted upon.\n\n> <link="https://github.com/Gurge44/EndlessHostRoles/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</link> - Outlines the standards of behaviour expected of all players and the consequences of violations.\n\nPress Accept to confirm you have read and agree to both.</size>
-Reject:Reject
-Accept:Accept
-Prefix.Bluetooth:Bluetooth
-Prefix.Degraded:Degraded
-Prefix.Focused:Focused
-Prefix.Priority:Priority
-Prefix.Transfer:Transfer
-Bouncer:Bouncer
-BouncerInfo:Guard Rooms
-BouncerInfoLong:(Crewmates):\nAs the Bouncer, you may pet to mark the room you're currently in and bounce off players who try to enter it while your ability is active.\n<b><size=125%>✽ Translation ✽</size></b>\n(Crewmates):\nBouncer ke roop mein, tum pet karke apne current room ko mark kar sakte ho aur jab tumhari ability active ho to jo players usme ghusne ki koshish karein unhe bounce off kar sakte ho.
-Bouncer.AbortBouncingIfLeftRoom:Abort Bouncing When Leaving The Room
-Bouncer.WhoGetsBounced:Who Gets Bounced Off
-Bouncer.WhoGetsBouncedOptions.Everyone:Everyone
-Bouncer.WhoGetsBouncedOptions.Impostors:<#ff1919>Impostors</color>
-Bouncer.WhoGetsBouncedOptions.ImpNKNPNE:<#ff1919>Imp</color>/<#ff5500>NK</color>/<#a10e49>NP</color>/<#ffff00>NE</color>
-Bouncer.Suffix:<#00ffa5>Guarding</color> <b>{0}</b>
-Bouncer.Suffix.RemainingSeconds: <#00ffff>({0}s left)</color>
-JudgeEHR:Judge
-JudgeEHRInfo:Silence in the courtroom!
-JudgeEHRInfoLong:(Crewmates):\nOverrule a meeting to eject an Impostor.\nIf wrong, you get ejected.
-JudgeTaskRequirementPercentage:Task Unlock
-Evader:Evader
-EvaderInfo:You're Invisible During Sabotages
-EvaderInfoLong:(Crewmates):\nAs the Evader, you are invisible during sabotages.\n<b><size=125%>✽ Translation ✽</size></b>\n(Crewmates):\nEvader ke roop mein, tum sabotages ke dauran invisible ho jaate ho.
-Prosecutor:Prosecutor
-ProsecutorInfo:Silence in the courtroom!
-ProsecutorInfoLong:(Crewmates):\nThe Prosecutor can prosecute a player during the meeting. If the target is evil, it's killed; if it's wrong, the Prosecutor dies. Use the <b>/cmd tl [player id]</b> command to prosecute and <b>/cmd id</b> to view player IDs. Prosecutors can prosecute all players when they're Madmate.\n<b><size=125%>✽ Translation ✽</size></b>\n(Crewmates):\nProsecutor meeting ke dauran kisi player ko prosecute kar sakta hai. Agar target evil hai, to wo mar jayega; agar galat hua, to Prosecutor khud mar jayega. Prosecute karne ke liye <b>/cmd tl [player id]</b> aur player IDs dekhne ke liye <b>/cmd id</b> use karo. Madmate banne par Prosecutors sabko prosecute kar sakte hain.
-Gatekeeper:Gatekeeper
-GatekeeperInfo:Keep Track Of People In Rooms
-GatekeeperInfoLong:(Impostors):\nAs the Gatekeeper, you may vanish/pet/shapeshift to mark the room you're in. From now, you'll see how many living players are in that room, updated in real time. Dead bodies aren't counted. You can have multiple marked rooms at the same time depending on settings.\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nGatekeeper ke roop mein, tum vanish/pet/shapeshift karke apne current room ko mark kar sakte ho. Ab se, tumhe dikhega ki us room mein kitne zinda players hain, jo real time mein update hota hai. Dead bodies count nahi hoti. Settings ke hisaab se tumhare ek saath multiple marked rooms ho sakte hain.
-Gatekeeper.MaxRoomsMarkedAtOnce:Max Rooms Marked At Once
-Transposer:Transposer
-TransposerInfo:Swap Players' Appearance
-TransposerInfoLong:(Impostors):\nAs the Transposer, you can select 2 players using your shapeshift menu to forcefully shapeshift them into each other for some time.\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nTransposer ke roop mein, tum apne shapeshift menu se 2 players select karke unhe forcefully kuch der ke liye ek-doosre mein shapeshift kar sakte ho.
-Tyrant:Tyrant
-TyrantInfo:Degrade players
-TyrantInfoLong:(Impostors):\nAs the Tyrant, you can mark a player with your Kill button, and when a meeting is called, the player will get the Degraded addon, which subtracts 1 from their total amount of votes. The Tyrant sees all Degraded players in black names. When the Tyrant dies, all players lose the Degraded addon. Double-click to kill normally.\n<b><size=125%>✽ Translation ✽</size></b>\n(Impostors):\nTyrant ke roop mein, apne Kill button se kisi player ko mark karo, aur jab meeting call hogi, to us player ko Degraded addon mil jayega, jo unke total votes mein se 1 kam kar deta hai. Tyrant ko saare Degraded players ke naam black mein dikhte hain. Jab Tyrant marta hai, to saare players Degraded addon kho dete hain. Normally kill karne ke liye double-click karo.
-TyrantButtonText:Degrade
-Bluetooth:Bluetooth
-BluetoothInfo:You know when your teammate dies
-BluetoothInfoLong:(Add-ons):\nWhen your teammate dies, you will see a red flash paired with a Reactor Sabotage alarm sound.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nJab tumhara teammate marta hai, to tumhe ek red flash dikhega saath mein ek Reactor Sabotage alarm sound.
-Degraded:Degraded
-DegradedInfo:You lost one of your votes
-DegradedInfoLong:(Add-ons):\nDegraded players were degraded by the Tyrant. When you vote, your vote count will be subtracted by 1. If the Tyrant who degraded you dies, you lose this add-on.
-Focused:Focused
-FocusedInfo:You Bypass On-Death Effects
-FocusedInfoLong:(Add-ons):\nAs a Focused player, you aren't affected by on-death effects, such as Bane, Bewilder, Beartrap, etc.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nFocused player ke roop mein, tum on-death effects se affect nahi hote, jaise Bane, Bewilder, Beartrap, etc.
-Priority:Priority
-PriorityInfo:Gets Necronomicon First
-PriorityInfoLong:(Add-ons):\nCan only be assigned to Coven roles who can receive Necronomicon. As the Priority, you will always receive the Necronomicon first, even if there is a Coven Leader. If multiple Priorities are present, one will be picked at random to get the Necronomicon first.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nSirf un Coven roles ko assign ho sakta hai jinhe Necronomicon mil sakta hai. Priority ke roop mein, tumhe hamesha sabse pehle Necronomicon milega, chahe Coven Leader bhi ho. Agar multiple Priorities maujood hon, to random se ek ko sabse pehle Necronomicon milega.
-Transfer:Transfer
-TransferInfo:Transfer Between Vents
-TransferInfoLong:(Add-ons):\nAs the Transfer, whenever you step on a vent, you teleport to a random vent.\n<b><size=125%>✽ Translation ✽</size></b>\n(Add-ons):\nTransfer ke roop mein, jab bhi tum kisi vent pe step karte ho, to tum kisi random vent pe teleport ho jaate ho.
-ModeShiftAndSeek:Gamemode: Shift And Seek
-HNS.ShiftAndSeek:SHIFT AND SEEK
-HNSSeekers:The <#ff1919>Seekers</color> are: {0}
-FoxHasVitals:Fox has Vitals
-Disguiser:Disguiser
-DisguiserInfo:Shapeshift!
-DisguiserInfoLong:Shapeshift!\n<b><size=125%>✽ Translation ✽</size></b>\nShapeshift karo!
-DisguiserSpeed:Disguiser Speed
-DisguiserVision:Disguiser Vision
-DisguiserCanOnlyKillShapeshiftTarget:Can Only Kill The Current Shapeshift Target
-DisguiserPenaltyForWrongKillAttempt:Penalty For Wrong Kill Attempts
-DisguiserPFWKA.BlockKill:Block Kill
-DisguiserPFWKA.Suicide:Suicide
-DisguiserPFWKA.ResetKillCooldown:Reset Kill Cooldown
-DisguiserToleranceBeforeSuicide:Tolerance (= number of wrong kill attempts allowed before suiciding)
-DisguiserResetKillCooldownTo:Reset Kill Cooldown To
-DisguiserShapeshiftCooldown:Disguiser Shapeshift Cooldown
-DisguiserShapeshiftDuration:Disguiser Shapeshift Duration
-DoomTag.PunishFreeze:Freeze
-DoomTag.FreezeDuration:Freeze Duration
-DoomTag.WrongKillFreeze:<color=#ff0000>Wrong target! You are frozen.</color>
-LatinSerbian:Latin Serbian
-CyrillicSerbian:Cyrillic Serbian
-HideHostText:Hide 'EHR-Host' Text
-EnableAnagramCommand:Enable use of /anagram
-UseJudgeAbilityAsTrigger:Use Judge Ability in Meetings to Select Targets Instead of Commands/Votes
-CommandDescription.StartNow:Starts the game immediately, without the countdown
-CommandForms.StartNow:startnow
-UsesJudgeAbilityAsTriggerNotice:<#ffff00>⚠ As this role, instead of commands and votes, you need to 'judge' your selected target!</color> <size=70%>(They won't actually be judged. This is just an ability trigger!)</size>
-AnagramDisabled:<#ff0000>X</color> The /anagram command is disabled in this lobby.
+Magician-GetIdToDesc-1:Slows down everyone nearby for some time.
 
 
 
@@ -10837,187 +10869,8 @@ AnagramDisabled:<#ff0000>X</color> The /anagram command is disabled in this lobb
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-SpiritGuide:
-SpiritGuideEHR:
-SpiritGuideEHRInfo:
-SpiritGuideEHRInfoLong:
-SpiritGuideCooldown:
-Helper.AbilityWorksAfterDeath:
-
-
-
-
-
-
-
-
-
-
-
-
+CommandDescription.Pet:
+CommandForms.Pet:
 
 
 
